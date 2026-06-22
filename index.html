@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Müasir Məhsul Kataloqu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Məhsul Kataloqu</h1>
+
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="Məhsul adı axtar...">
+        
+        <select id="categoryFilter">
+            <option value="all">Bütün Kateqoriyalar</option>
+            <option value="Telefon">Telefonlar</option>
+            <option value="Noutbuk">Noutbuklar</option>
+            <option value="Aksesuar">Aksesuarlar</option>
+        </select>
+
+        <select id="priceSort">
+            <option value="default">Sıralama (Defolt)</option>
+            <option value="low-high">Qiymət: Ucuzdan Bahaya</option>
+            <option value="high-low">Qiymət: Bahadan Ucuza</option>
+        </select>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
